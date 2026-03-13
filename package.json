@@ -1,0 +1,13 @@
+{
+  "name": "tradingview-screenshot-automation",
+  "version": "1.0.0",
+  "description": "Automated TradingView chart screenshots",
+  "main": "tradingview-screenshots.js",
+  "scripts": {
+    "screenshots": "node tradingview-screenshots.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(playwright install:*)",
+      "Bash(python:*)",
+      "Bash(node:*)",
+      "Bash(start:*)",
+      "Bash(timeout:*)",
+      "Bash(ls:*)",
+      "Bash(git init)"
+    ]
+  }
+}

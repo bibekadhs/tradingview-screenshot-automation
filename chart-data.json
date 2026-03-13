@@ -1,0 +1,916 @@
+{
+  "dates": [
+    {
+      "date": "2026-03-08",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-07",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    }
+  ],
+  "charts": {
+    "2026-03-08": {
+      "date": "2026-03-08",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-08/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-08/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    "2026-03-07": {
+      "date": "2026-03-07",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-07/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-07/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    "2026-03-06": {
+      "date": "2026-03-06",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-06/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-06/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    "2026-03-05": {
+      "date": "2026-03-05",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-05/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-05/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    },
+    "2026-03-04": {
+      "date": "2026-03-04",
+      "es": [
+        {
+          "file": "ES_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_Daily.jpg"
+        },
+        {
+          "file": "ES_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_4Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_1Hour.jpg"
+        },
+        {
+          "file": "ES_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_15Min.jpg"
+        },
+        {
+          "file": "ES_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_5Min.jpg"
+        },
+        {
+          "file": "ES_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_1Min.jpg"
+        },
+        {
+          "file": "ES_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-04/ES/ES_Futures_Weekly.jpg"
+        }
+      ],
+      "nq": [
+        {
+          "file": "NQ_Futures_Daily.jpg",
+          "name": "Daily",
+          "label": "1D",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_Daily.jpg"
+        },
+        {
+          "file": "NQ_Futures_4Hour.jpg",
+          "name": "4 Hour",
+          "label": "4H",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_4Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Hour.jpg",
+          "name": "1 Hour",
+          "label": "1H",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_1Hour.jpg"
+        },
+        {
+          "file": "NQ_Futures_15Min.jpg",
+          "name": "15 Minute",
+          "label": "15",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_15Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_5Min.jpg",
+          "name": "5 Minute",
+          "label": "5",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_5Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_1Min.jpg",
+          "name": "1 Minute",
+          "label": "1",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_1Min.jpg"
+        },
+        {
+          "file": "NQ_Futures_Weekly.jpg",
+          "name": "Weekly",
+          "label": "1W",
+          "path": "tradingview-screenshots/2026-03-04/NQ/NQ_Futures_Weekly.jpg"
+        }
+      ]
+    }
+  }
+}
